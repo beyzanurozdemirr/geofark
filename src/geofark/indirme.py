@@ -1,15 +1,20 @@
-"""Büyük veri dosyalarını indirme ve özetini doğrulama."""
+"""OSCD arşivlerini indirme, özetini doğrulama ve güvenli biçimde açma."""
 
 import hashlib
 import shutil
 import time
-from collections.abc import Callable
+import zipfile
+from collections.abc import Callable, Iterable
 from http.client import HTTPException
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+from geofark.oscd import ARSIVLER, Arsiv
+
 PARCA_BOYUTU = 1 << 20
+# Arşiv eksiksiz açılınca yazılır; içinde kaynak zip dosyasının özeti durur.
+ISARET_DOSYASI = ".kaynak-sha256"
 
 Bildir = Callable[[str], None]
 
@@ -88,3 +93,45 @@ def dosya_indir(
     parca.replace(hedef)
     bildir(f"{hedef.name}: indirildi, özeti doğru")
     return hedef
+
+
+def _hedef_yolu(uye: str, hedef: Path) -> Path:
+    """Zip üyesinin açılacağı yer; arşivin en üstteki ortak dizini atılır."""
+    parcalar = PurePosixPath(uye).parts
+    if uye.startswith("/") or "\\" in uye or ".." in parcalar or len(parcalar) < 2:
+        raise IndirmeHatasi(f"Arşivde güvensiz veya beklenmeyen dosya yolu var: {uye!r}")
+    return hedef.joinpath(*parcalar[1:])
+
+
+def arsiv_ac(zip_yolu: Path, hedef: Path, *, sha256: str) -> int:
+    """Arşivi `hedef` altına aç ve yazılan dosya sayısını döndür.
+
+    Aynı arşiv daha önce eksiksiz açıldıysa bir şey yapmaz ve 0 döndürür. Yarım kalan
+    açma işlemi işaret dosyası bırakmadığı için sonraki çalıştırmada yinelenir.
+    """
+    isaret = hedef / ISARET_DOSYASI
+    if isaret.exists() and isaret.read_text(encoding="utf-8").strip() == sha256:
+        return 0
+    isaret.unlink(missing_ok=True)
+    try:
+        with zipfile.ZipFile(zip_yolu) as z:
+            # Bütün yollar yazmaya başlamadan önce denetlenir.
+            dosyalar = [(u, _hedef_yolu(u.filename, hedef)) for u in z.infolist() if not u.is_dir()]
+            for uye, yol in dosyalar:
+                yol.parent.mkdir(parents=True, exist_ok=True)
+                with z.open(uye) as kaynak, yol.open("wb") as f:
+                    shutil.copyfileobj(kaynak, f, PARCA_BOYUTU)
+    except zipfile.BadZipFile as hata:
+        raise IndirmeHatasi(f"{zip_yolu.name}: zip dosyası bozuk ({hata})") from hata
+    isaret.write_text(sha256 + "\n", encoding="utf-8")
+    return len(dosyalar)
+
+
+def oscd_indir(kok: Path, *, arsivler: Iterable[Arsiv] = ARSIVLER, bildir: Bildir = print) -> None:
+    """OSCD arşivlerini `kok/arsiv` altına indir, doğrula ve `kok` altına aç."""
+    for a in arsivler:
+        zip_yolu = dosya_indir(
+            a.url, kok / "arsiv" / a.ad, boyut=a.boyut, sha256=a.sha256, bildir=bildir
+        )
+        adet = arsiv_ac(zip_yolu, kok / a.hedef, sha256=a.sha256)
+        bildir(f"{a.ad}: {adet} dosya açıldı" if adet else f"{a.ad}: daha önce açılmış")

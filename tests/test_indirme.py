@@ -1,10 +1,12 @@
 import hashlib
 import threading
+import zipfile
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from types import SimpleNamespace
 
 import pytest
 
-from geofark.indirme import IndirmeHatasi, dosya_indir
+from geofark.indirme import ISARET_DOSYASI, IndirmeHatasi, arsiv_ac, dosya_indir, oscd_indir
 
 ICERIK = bytes(range(256)) * 40
 OZET = hashlib.sha256(ICERIK).hexdigest()
@@ -112,3 +114,62 @@ def test_sunucu_hatasi_yeniden_denenir(sunucu, tmp_path):
     with pytest.raises(IndirmeHatasi):
         _indir(sunucu, tmp_path / "veri.zip", deneme=3)
     assert len(sunucu.istekler) == 3
+
+
+def _zip_yaz(yol, uyeler):
+    with zipfile.ZipFile(yol, "w") as z:
+        for ad, icerik in uyeler.items():
+            z.writestr(ad, icerik)
+    return yol
+
+
+def test_arsiv_ust_dizin_atilarak_acilir(tmp_path):
+    z = _zip_yaz(
+        tmp_path / "a.zip", {"OSCD - Images/paris/dates.txt": "x", "OSCD - Images/o.txt": "y"}
+    )
+    assert arsiv_ac(z, tmp_path / "goruntuler", sha256="ozet") == 2
+    assert (tmp_path / "goruntuler/paris/dates.txt").read_text() == "x"
+    assert (tmp_path / "goruntuler" / ISARET_DOSYASI).read_text() == "ozet\n"
+
+
+def test_ayni_arsiv_ikinci_kez_acilmaz(tmp_path):
+    z = _zip_yaz(tmp_path / "a.zip", {"kok/a.txt": "x"})
+    arsiv_ac(z, tmp_path / "h", sha256="ozet")
+    assert arsiv_ac(z, tmp_path / "h", sha256="ozet") == 0
+    assert arsiv_ac(z, tmp_path / "h", sha256="yeni") == 1
+
+
+@pytest.mark.parametrize(
+    "ad", ["kok/../../disari.txt", "/etc/disari.txt", "kok/..\\disari.txt", "tek.txt"]
+)
+def test_hedef_disina_yazan_arsiv_reddedilir(tmp_path, ad):
+    z = _zip_yaz(tmp_path / "a.zip", {"kok/iyi.txt": "x", ad: "kötü"})
+    with pytest.raises(IndirmeHatasi, match="güvensiz"):
+        arsiv_ac(z, tmp_path / "h", sha256="ozet")
+    assert not (tmp_path / "h").exists()
+
+
+def test_bozuk_uye_isaret_birakmaz(tmp_path):
+    z = _zip_yaz(tmp_path / "a.zip", {"kok/a.txt": "saglam-icerik"})
+    z.write_bytes(z.read_bytes().replace(b"saglam-icerik", b"bozuk--icerik"))
+    with pytest.raises(IndirmeHatasi, match="bozuk"):
+        arsiv_ac(z, tmp_path / "h", sha256="ozet")
+    assert not (tmp_path / "h" / ISARET_DOSYASI).exists()
+
+
+def test_indirme_ve_acma_birlikte_calisir(sunucu, tmp_path):
+    sunucu.icerik = _zip_yaz(tmp_path / "kaynak.zip", {"OSCD/paris/a.txt": "x"}).read_bytes()
+    arsiv = SimpleNamespace(
+        ad="images.zip",
+        url=sunucu.url,
+        boyut=len(sunucu.icerik),
+        sha256=hashlib.sha256(sunucu.icerik).hexdigest(),
+        hedef="goruntuler",
+    )
+    iletiler = []
+    for _ in range(2):
+        oscd_indir(tmp_path / "oscd", arsivler=[arsiv], bildir=iletiler.append)
+    assert (tmp_path / "oscd/goruntuler/paris/a.txt").read_text() == "x"
+    assert len(sunucu.istekler) == 1
+    assert "images.zip: 1 dosya açıldı" in iletiler
+    assert iletiler[-1] == "images.zip: daha önce açılmış"
