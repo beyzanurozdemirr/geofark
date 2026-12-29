@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Beyza" }]
-dependencies = []
+dependencies = ["numpy>=1.26", "pillow>=10", "tifffile>=2024.1"]
 
 [project.scripts]
 geofark = "geofark.cli:main"
