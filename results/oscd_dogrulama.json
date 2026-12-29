@@ -1,0 +1,255 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "sehir_sayisi": 24,
+  "sorunlu_sehir_sayisi": 0,
+  "egitim": {
+    "toplam_piksel": 6517578,
+    "degisen_piksel": 149190,
+    "degisim_orani": 0.02289
+  },
+  "sehirler": [
+    {
+      "sehir": "abudhabi",
+      "bolum": "egitim",
+      "yukseklik": 799,
+      "genislik": 785,
+      "tarih_1": "2016-01-20",
+      "tarih_2": "2018-03-28",
+      "degisen_piksel": 23592,
+      "sorunlar": []
+    },
+    {
+      "sehir": "aguasclaras",
+      "bolum": "egitim",
+      "yukseklik": 471,
+      "genislik": 525,
+      "tarih_1": "2015-09-16",
+      "tarih_2": "2017-10-15",
+      "degisen_piksel": 4056,
+      "sorunlar": []
+    },
+    {
+      "sehir": "beihai",
+      "bolum": "egitim",
+      "yukseklik": 902,
+      "genislik": 772,
+      "tarih_1": "2016-12-09",
+      "tarih_2": "2018-03-09",
+      "degisen_piksel": 17318,
+      "sorunlar": []
+    },
+    {
+      "sehir": "beirut",
+      "bolum": "egitim",
+      "yukseklik": 1180,
+      "genislik": 1070,
+      "tarih_1": "2015-08-20",
+      "tarih_2": "2017-10-03",
+      "degisen_piksel": 33918,
+      "sorunlar": []
+    },
+    {
+      "sehir": "bercy",
+      "bolum": "egitim",
+      "yukseklik": 395,
+      "genislik": 360,
+      "tarih_1": "2016-11-30",
+      "tarih_2": "2017-08-29",
+      "degisen_piksel": 1046,
+      "sorunlar": []
+    },
+    {
+      "sehir": "bordeaux",
+      "bolum": "egitim",
+      "yukseklik": 517,
+      "genislik": 461,
+      "tarih_1": "2016-05-04",
+      "tarih_2": "2017-10-26",
+      "degisen_piksel": 2380,
+      "sorunlar": []
+    },
+    {
+      "sehir": "cupertino",
+      "bolum": "egitim",
+      "yukseklik": 1015,
+      "genislik": 788,
+      "tarih_1": "2015-09-18",
+      "tarih_2": "2018-03-26",
+      "degisen_piksel": 18942,
+      "sorunlar": []
+    },
+    {
+      "sehir": "hongkong",
+      "bolum": "egitim",
+      "yukseklik": 695,
+      "genislik": 540,
+      "tarih_1": "2016-09-27",
+      "tarih_2": "2018-03-23",
+      "degisen_piksel": 13379,
+      "sorunlar": []
+    },
+    {
+      "sehir": "mumbai",
+      "bolum": "egitim",
+      "yukseklik": 858,
+      "genislik": 557,
+      "tarih_1": "2015-11-30",
+      "tarih_2": "2018-03-19",
+      "degisen_piksel": 12244,
+      "sorunlar": []
+    },
+    {
+      "sehir": "nantes",
+      "bolum": "egitim",
+      "yukseklik": 522,
+      "genislik": 582,
+      "tarih_1": "2015-08-21",
+      "tarih_2": "2017-10-14",
+      "degisen_piksel": 3449,
+      "sorunlar": []
+    },
+    {
+      "sehir": "paris",
+      "bolum": "egitim",
+      "yukseklik": 408,
+      "genislik": 390,
+      "tarih_1": "2016-11-30",
+      "tarih_2": "2017-11-07",
+      "degisen_piksel": 458,
+      "sorunlar": []
+    },
+    {
+      "sehir": "pisa",
+      "bolum": "egitim",
+      "yukseklik": 776,
+      "genislik": 718,
+      "tarih_1": "2015-07-04",
+      "tarih_2": "2018-02-11",
+      "degisen_piksel": 9130,
+      "sorunlar": []
+    },
+    {
+      "sehir": "rennes",
+      "bolum": "egitim",
+      "yukseklik": 339,
+      "genislik": 563,
+      "tarih_1": "2015-08-21",
+      "tarih_2": "2017-06-21",
+      "degisen_piksel": 4932,
+      "sorunlar": []
+    },
+    {
+      "sehir": "saclay_e",
+      "bolum": "egitim",
+      "yukseklik": 639,
+      "genislik": 688,
+      "tarih_1": "2016-03-15",
+      "tarih_2": "2017-08-29",
+      "degisen_piksel": 4346,
+      "sorunlar": []
+    },
+    {
+      "sehir": "brasilia",
+      "bolum": "test",
+      "yukseklik": 433,
+      "genislik": 469,
+      "tarih_1": "2015-09-16",
+      "tarih_2": "2017-10-17",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "chongqing",
+      "bolum": "test",
+      "yukseklik": 730,
+      "genislik": 544,
+      "tarih_1": "2017-04-14",
+      "tarih_2": "2018-04-02",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "dubai",
+      "bolum": "test",
+      "yukseklik": 774,
+      "genislik": 634,
+      "tarih_1": "2015-12-11",
+      "tarih_2": "2018-03-30",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "lasvegas",
+      "bolum": "test",
+      "yukseklik": 824,
+      "genislik": 716,
+      "tarih_1": "2015-08-20",
+      "tarih_2": "2018-02-05",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "milano",
+      "bolum": "test",
+      "yukseklik": 545,
+      "genislik": 558,
+      "tarih_1": "2016-12-28",
+      "tarih_2": "2018-01-22",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "montpellier",
+      "bolum": "test",
+      "yukseklik": 426,
+      "genislik": 451,
+      "tarih_1": "2015-08-12",
+      "tarih_2": "2017-10-30",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "norcia",
+      "bolum": "test",
+      "yukseklik": 241,
+      "genislik": 385,
+      "tarih_1": "2015-07-11",
+      "tarih_2": "2017-10-18",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "rio",
+      "bolum": "test",
+      "yukseklik": 353,
+      "genislik": 426,
+      "tarih_1": "2016-04-24",
+      "tarih_2": "2017-10-11",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "saclay_w",
+      "bolum": "test",
+      "yukseklik": 639,
+      "genislik": 688,
+      "tarih_1": "2016-03-15",
+      "tarih_2": "2017-08-29",
+      "degisen_piksel": null,
+      "sorunlar": []
+    },
+    {
+      "sehir": "valencia",
+      "bolum": "test",
+      "yukseklik": 458,
+      "genislik": 476,
+      "tarih_1": "2016-07-30",
+      "tarih_2": "2017-11-07",
+      "degisen_piksel": null,
+      "sorunlar": []
+    }
+  ]
+}
