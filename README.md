@@ -6,7 +6,7 @@ Aynı yerin iki tarihli Sentinel-2 uydu görüntüsünden değişim tespiti.
 - **Su alanı:** Tuz Gölü için NDWI indeksi
 - **Demo:** Streamlit ile değişim haritası
 
-> **Durum:** geliştirme aşamasında. Şu an paket iskeleti ve bant tanımları hazır; henüz eğitilmiş model veya sonuç yok. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
+> **Durum:** geliştirme aşamasında. Şu an veri indirme ve denetim hazır; henüz eğitilmiş model veya skor yok. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
 
 ## Neden iki ayrı yöntem?
 
@@ -25,6 +25,15 @@ pip install -e ".[dev]"
 geofark bantlar
 ```
 
+## Veriyi hazırlama
+
+```bash
+geofark indir      # OSCD'yi data/oscd altına indirir, sha256 özetini doğrular, açar
+geofark dogrula    # 24 şehrin bantlarını, etiketlerini ve tarihlerini denetler
+```
+
+İndirme 513 MB'tır; zip ve açılmış dosyalar birlikte yaklaşık 1,3 GB yer tutar. İndirme yarıda kesilirse aynı komut kaldığı yerden sürer.
+
 ## Geliştirme
 
 ```bash
@@ -41,13 +50,13 @@ Testler küçük sentetik veriyle çalışır, OSCD indirmesi istemez.
 |---|---|
 | `src/geofark/` | Python paketi |
 | `tests/` | Testler |
-| `docs/` | Plan ve ilerleme günlüğü |
-| `results/` | Deney sonuçları (JSON) |
+| `docs/` | Plan, veri kartı ve ilerleme günlüğü |
+| `results/` | Denetim ve deney sonuçları (JSON) |
 | `models/` | Küçük model ağırlıkları |
 
 ## Veri ve lisans
 
-Projede [OSCD](https://huggingface.co/datasets/hkristen/oscd) (Onera Satellite Change Detection) verisi kullanılacak. Veri **CC BY-NC-SA 4.0** lisanslıdır: atıf gerekir, ticari kullanım yasaktır, uyarlamalar aynı lisansla paylaşılır. Veri bu depoda yer almaz.
+Projede [OSCD](https://huggingface.co/datasets/hkristen/oscd) (Onera Satellite Change Detection) verisi kullanılıyor. Veri **CC BY-NC-SA 4.0** lisanslıdır: atıf gerekir, ticari kullanım yasaktır, uyarlamalar aynı lisansla paylaşılır. Veri bu depoda yer almaz. İçeriği ve bilinen sorunları: [docs/VERI_KARTI.md](docs/VERI_KARTI.md).
 
 Depodaki kod [MIT](LICENSE) lisanslıdır. MIT lisansı OSCD verisini kapsamaz.
 
