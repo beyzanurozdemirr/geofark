@@ -1,7 +1,29 @@
 # İlerleme günlüğü
 
-**Tamamlanan son gün:** 2 / 28
-**Sıradaki:** 3. gün, bant okuma, 10 m ızgaraya hizalama ve normalizasyon
+**Tamamlanan son gün:** 3 / 28
+**Sıradaki:** 4. gün, 96x96 parçalama ve şehir bazında eğitim/doğrulama ayrımı
+
+## 3. gün: bant okuma, hizalama, normalizasyon (30 Aralık 2026)
+
+Yapılanlar:
+
+- `geofark.okuma`: şehrin iki tarihini, etiketini ve geçerli piksel maskesini okur; test etiketini açık izin olmadan vermez
+- `geofark.hizalama`: 20 ve 60 m bantları kaydırmadan 10 m ızgaraya taşır
+- `geofark.normalizasyon`: görüntü başına z-skoru, ±5'te kırpma; parça için bütün görüntünün istatistiği verilebilir
+- `geofark.deneyler`: iki kararın dayandığı, yeniden çalıştırılabilir ölçümler
+- [Ön işleme belgesi](ON_ISLEME.md); paket lisansı SPDX biçimine geçti (eski biçim setuptools'tan kaldırılacak)
+
+Sonuçlar (14 eğitim şehri):
+
+- Büyütmede kübik yöntem iki ölçümde de en iyi: 20 m için geri kazanma hatası 0,328 (en yakın komşu 0,373), `_rect` ile uyum 0,991
+- Görüntü başına z-skoru, iki tarih farkının değişimi ayırma gücünü (AUC) ortalama 0,764'ten 0,842'ye çıkardı; 12 şehirde iyileşme, `cupertino` ve `mumbai`de çok küçük düşüş var
+- Okuyucu 24 şehrin tümünde çalıştı. Yerelde Python 3.13 ile 120 test geçti, ruff temiz. Henüz model veya skor yok.
+
+Sonraki günlere notlar:
+
+- 4. gün: istatistik parçadan değil bütün görüntüden hesaplanmalı (`istatistik_hesapla`, sonra `normalle(parca, istatistik)`). Parçalarda `gecerli` maskesi de taşınmalı.
+- 6. gün: `ayirma_gucu` (AUC) hazır; fark + Otsu temel çizgisi normallenmiş görüntüyle kurulmalı. `saclay_e` ve `pisa` en zor şehirler (AUC 0,71).
+- 22. gün: NDWI ham yansıtmadan hesaplanmalı; 25 Ocak 2022 sonrası ürünlerde önce 1000 çıkarılmalı.
 
 ## 2. gün: OSCD verisi (29 Aralık 2026)
 
