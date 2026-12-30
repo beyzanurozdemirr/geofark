@@ -1,0 +1,139 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "olcu": "13 bantlı farkın büyüklüğü için AUC (model skoru değildir)",
+  "kirpma": 5.0,
+  "yontemler": {
+    "yansitma": {
+      "auc_ortalama": 0.7639,
+      "auc_en_dusuk": 0.5118,
+      "yansitmadan_iyi_sehir": 0
+    },
+    "genel_z": {
+      "auc_ortalama": 0.7731,
+      "auc_en_dusuk": 0.4552,
+      "yansitmadan_iyi_sehir": 9,
+      "degisende_kirpilan_oran": 0.00243
+    },
+    "yuzdelik_2_98": {
+      "auc_ortalama": 0.8123,
+      "auc_en_dusuk": 0.6442,
+      "yansitmadan_iyi_sehir": 12,
+      "degisende_kirpilan_oran": 0.11762
+    },
+    "medyan_iqr": {
+      "auc_ortalama": 0.844,
+      "auc_en_dusuk": 0.7223,
+      "yansitmadan_iyi_sehir": 12,
+      "degisende_kirpilan_oran": 0.03951
+    },
+    "goruntu_z": {
+      "auc_ortalama": 0.8416,
+      "auc_en_dusuk": 0.7056,
+      "yansitmadan_iyi_sehir": 12,
+      "degisende_kirpilan_oran": 0.0142
+    }
+  },
+  "sehir_auc": {
+    "abudhabi": {
+      "yansitma": 0.7385,
+      "genel_z": 0.7304,
+      "yuzdelik_2_98": 0.7952,
+      "medyan_iqr": 0.791,
+      "goruntu_z": 0.7989
+    },
+    "aguasclaras": {
+      "yansitma": 0.6993,
+      "genel_z": 0.6887,
+      "yuzdelik_2_98": 0.7315,
+      "medyan_iqr": 0.7487,
+      "goruntu_z": 0.749
+    },
+    "beihai": {
+      "yansitma": 0.7876,
+      "genel_z": 0.8084,
+      "yuzdelik_2_98": 0.8358,
+      "medyan_iqr": 0.895,
+      "goruntu_z": 0.8759
+    },
+    "beirut": {
+      "yansitma": 0.8247,
+      "genel_z": 0.8286,
+      "yuzdelik_2_98": 0.8773,
+      "medyan_iqr": 0.9096,
+      "goruntu_z": 0.9121
+    },
+    "bercy": {
+      "yansitma": 0.6528,
+      "genel_z": 0.6849,
+      "yuzdelik_2_98": 0.6998,
+      "medyan_iqr": 0.7708,
+      "goruntu_z": 0.785
+    },
+    "bordeaux": {
+      "yansitma": 0.729,
+      "genel_z": 0.7632,
+      "yuzdelik_2_98": 0.7413,
+      "medyan_iqr": 0.827,
+      "goruntu_z": 0.8381
+    },
+    "cupertino": {
+      "yansitma": 0.9539,
+      "genel_z": 0.9582,
+      "yuzdelik_2_98": 0.9397,
+      "medyan_iqr": 0.9481,
+      "goruntu_z": 0.9499
+    },
+    "hongkong": {
+      "yansitma": 0.7909,
+      "genel_z": 0.7855,
+      "yuzdelik_2_98": 0.7633,
+      "medyan_iqr": 0.8271,
+      "goruntu_z": 0.809
+    },
+    "mumbai": {
+      "yansitma": 0.8494,
+      "genel_z": 0.8489,
+      "yuzdelik_2_98": 0.8668,
+      "medyan_iqr": 0.8132,
+      "goruntu_z": 0.8434
+    },
+    "nantes": {
+      "yansitma": 0.8542,
+      "genel_z": 0.8871,
+      "yuzdelik_2_98": 0.9028,
+      "medyan_iqr": 0.9278,
+      "goruntu_z": 0.9175
+    },
+    "paris": {
+      "yansitma": 0.9045,
+      "genel_z": 0.9168,
+      "yuzdelik_2_98": 0.9342,
+      "medyan_iqr": 0.9357,
+      "goruntu_z": 0.9403
+    },
+    "pisa": {
+      "yansitma": 0.5505,
+      "genel_z": 0.5891,
+      "yuzdelik_2_98": 0.6969,
+      "medyan_iqr": 0.7223,
+      "goruntu_z": 0.7056
+    },
+    "rennes": {
+      "yansitma": 0.8473,
+      "genel_z": 0.8784,
+      "yuzdelik_2_98": 0.9439,
+      "medyan_iqr": 0.9565,
+      "goruntu_z": 0.9472
+    },
+    "saclay_e": {
+      "yansitma": 0.5118,
+      "genel_z": 0.4552,
+      "yuzdelik_2_98": 0.6442,
+      "medyan_iqr": 0.743,
+      "goruntu_z": 0.7098
+    }
+  }
+}
