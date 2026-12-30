@@ -6,7 +6,7 @@ Aynı yerin iki tarihli Sentinel-2 uydu görüntüsünden değişim tespiti.
 - **Su alanı:** Tuz Gölü için NDWI indeksi
 - **Demo:** Streamlit ile değişim haritası
 
-> **Durum:** geliştirme aşamasında. Şu an veri indirme ve denetim hazır; henüz eğitilmiş model veya skor yok. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
+> **Durum:** geliştirme aşamasında. Şu an veri indirme, denetim, bant okuma ve normalizasyon hazır; henüz eğitilmiş model veya skor yok. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
 
 ## Neden iki ayrı yöntem?
 
@@ -34,6 +34,8 @@ geofark dogrula    # 24 şehrin bantlarını, etiketlerini ve tarihlerini denetl
 
 İndirme 513 MB'tır; zip ve açılmış dosyalar birlikte yaklaşık 1,3 GB yer tutar. İndirme yarıda kesilirse aynı komut kaldığı yerden sürer.
 
+Bantların okunması, 10 m ızgaraya taşınması ve normalizasyonu Python'dan kullanılır. Örnek kod, kararlar ve ölçümler: [docs/ON_ISLEME.md](docs/ON_ISLEME.md).
+
 ## Geliştirme
 
 ```bash
@@ -50,7 +52,8 @@ Testler küçük sentetik veriyle çalışır, OSCD indirmesi istemez.
 |---|---|
 | `src/geofark/` | Python paketi |
 | `tests/` | Testler |
-| `docs/` | Plan, veri kartı ve ilerleme günlüğü |
+| `src/geofark/deneyler/` | Yeniden çalıştırılabilir ölçümler |
+| `docs/` | Plan, veri kartı, ön işleme kararları ve ilerleme günlüğü |
 | `results/` | Denetim ve deney sonuçları (JSON) |
 | `models/` | Küçük model ağırlıkları |
 
