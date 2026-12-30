@@ -1,0 +1,43 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "sehirler": [
+    "abudhabi",
+    "aguasclaras",
+    "beihai",
+    "beirut",
+    "bercy",
+    "bordeaux",
+    "cupertino",
+    "hongkong",
+    "mumbai",
+    "nantes",
+    "paris",
+    "pisa",
+    "rennes",
+    "saclay_e"
+  ],
+  "tarih_no": 1,
+  "yontemler": {
+    "en_yakin": {
+      "geri_kazanma_hatasi_20m": 0.3731,
+      "geri_kazanma_hatasi_60m": 0.6378,
+      "rect_uyumu_20m": 0.9692,
+      "rect_uyumu_60m": 0.9159
+    },
+    "dogrusal": {
+      "geri_kazanma_hatasi_20m": 0.3686,
+      "geri_kazanma_hatasi_60m": 0.6288,
+      "rect_uyumu_20m": 0.9876,
+      "rect_uyumu_60m": 0.9571
+    },
+    "kubik": {
+      "geri_kazanma_hatasi_20m": 0.3281,
+      "geri_kazanma_hatasi_60m": 0.6111,
+      "rect_uyumu_20m": 0.9907,
+      "rect_uyumu_60m": 0.959
+    }
+  }
+}
