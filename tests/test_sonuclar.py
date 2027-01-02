@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 
+from geofark.ayrim import DOGRULAMA, EGITIM
 from geofark.hizalama import VARSAYILAN_YONTEM
 from geofark.normalizasyon import KIRPMA
 from geofark.oscd import EGITIM_SEHIRLERI, HF_SURUMU, SEHIRLER
@@ -61,3 +62,18 @@ def test_normalizasyon_sonucu_koddaki_ayarla_uretilmis():
 
 def test_parcalama_sonucu_koddaki_boyutla_uretilmis():
     assert _oku("parcalama.json")["parca_boyutu"] == PARCA_BOYUTU
+
+
+def test_temel_cizgi_ayari_egitimde_secilmis_ve_dogrulamada_olculmus():
+    sonuc = _oku("temel_cizgi.json")
+    tarama = sonuc["ayar_secimi"]["tarama"]
+    assert sonuc["ayar_secimi"]["secilen"] == max(tarama, key=lambda t: t["egitim_f1"])
+    for yontem in sonuc["yontemler"].values():
+        assert list(yontem["egitim"]["sehirler"]) == list(EGITIM)
+        assert list(yontem["dogrulama"]["sehirler"]) == list(DOGRULAMA)
+
+
+def test_belgedeki_cita_sonuc_dosyasiyla_ayni():
+    f1 = _oku("temel_cizgi.json")["yontemler"]["yumusatma_sabit_esik"]["dogrulama"]["toplam"]["f1"]
+    belge = (SONUCLAR.parent / "docs" / "TEMEL_CIZGI.md").read_text(encoding="utf-8")
+    assert f"doğrulamada F1 {f1:.3f}".replace(".", ",") in belge

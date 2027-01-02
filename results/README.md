@@ -1,6 +1,6 @@
 # Sonuçlar
 
-Gerçekten çalıştırılmış denetim ve deneylerin JSON çıktıları burada durur. Henüz model skoru yok.
+Gerçekten çalıştırılmış denetim ve deneylerin JSON çıktıları burada durur. Eğitilmiş model skoru henüz yok; `temel_cizgi.json` öğrenmeyen yöntemlerin skorudur.
 
 | Dosya | İçerik | Üreten komut |
 |---|---|---|
@@ -11,3 +11,4 @@ Gerçekten çalıştırılmış denetim ve deneylerin JSON çıktıları burada 
 | `parcalama.json` | Üç adım için parça sayıları, kenara yaslanmazsa kaybolan pikseller | `python -m geofark.deneyler.parcalama --cikti results/parcalama.json` |
 | `sinif_dengesi.json` | Değişim oranı ve değişim alanlarının boyutu (10 eğitim şehri) | `python -m geofark.deneyler.sinif_dengesi --cikti results/sinif_dengesi.json` |
 | `bant_ayirma.json` | Bantların ve bant gruplarının ayırma gücü (AUC, 10 eğitim şehri) | `python -m geofark.deneyler.bant_ayirma --cikti results/bant_ayirma.json` |
+| `temel_cizgi.json` | Öğrenmeyen dört yöntemin eğitim ve doğrulama skorları, seçilen eşik | `python -m geofark.deneyler.temel_cizgi --cikti results/temel_cizgi.json` |
