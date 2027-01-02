@@ -1,0 +1,180 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "olcu": "normallenmiş mutlak fark için AUC (model skoru değildir)",
+  "sehirler": [
+    "abudhabi",
+    "beihai",
+    "beirut",
+    "bercy",
+    "bordeaux",
+    "cupertino",
+    "mumbai",
+    "paris",
+    "pisa",
+    "saclay_e"
+  ],
+  "bantlar": {
+    "B01": {
+      "auc_ortalama": 0.7655,
+      "auc_en_dusuk": 0.6424,
+      "auc_en_yuksek": 0.9092,
+      "ortalama_yon": 0.126,
+      "parlaklasan_sehir": 6
+    },
+    "B02": {
+      "auc_ortalama": 0.7884,
+      "auc_en_dusuk": 0.6758,
+      "auc_en_yuksek": 0.9252,
+      "ortalama_yon": 0.146,
+      "parlaklasan_sehir": 6
+    },
+    "B03": {
+      "auc_ortalama": 0.7935,
+      "auc_en_dusuk": 0.6976,
+      "auc_en_yuksek": 0.9149,
+      "ortalama_yon": 0.1,
+      "parlaklasan_sehir": 6
+    },
+    "B04": {
+      "auc_ortalama": 0.7951,
+      "auc_en_dusuk": 0.7007,
+      "auc_en_yuksek": 0.9237,
+      "ortalama_yon": 0.086,
+      "parlaklasan_sehir": 6
+    },
+    "B05": {
+      "auc_ortalama": 0.8013,
+      "auc_en_dusuk": 0.7053,
+      "auc_en_yuksek": 0.8938,
+      "ortalama_yon": 0.06,
+      "parlaklasan_sehir": 6
+    },
+    "B06": {
+      "auc_ortalama": 0.7452,
+      "auc_en_dusuk": 0.5817,
+      "auc_en_yuksek": 0.8638,
+      "ortalama_yon": -0.061,
+      "parlaklasan_sehir": 3
+    },
+    "B07": {
+      "auc_ortalama": 0.7289,
+      "auc_en_dusuk": 0.541,
+      "auc_en_yuksek": 0.8566,
+      "ortalama_yon": -0.116,
+      "parlaklasan_sehir": 4
+    },
+    "B08": {
+      "auc_ortalama": 0.7143,
+      "auc_en_dusuk": 0.5318,
+      "auc_en_yuksek": 0.8637,
+      "ortalama_yon": -0.125,
+      "parlaklasan_sehir": 4
+    },
+    "B8A": {
+      "auc_ortalama": 0.724,
+      "auc_en_dusuk": 0.5383,
+      "auc_en_yuksek": 0.8492,
+      "ortalama_yon": -0.145,
+      "parlaklasan_sehir": 4
+    },
+    "B09": {
+      "auc_ortalama": 0.6844,
+      "auc_en_dusuk": 0.536,
+      "auc_en_yuksek": 0.8357,
+      "ortalama_yon": -0.146,
+      "parlaklasan_sehir": 5
+    },
+    "B10": {
+      "auc_ortalama": 0.5276,
+      "auc_en_dusuk": 0.4533,
+      "auc_en_yuksek": 0.6334,
+      "ortalama_yon": -0.022,
+      "parlaklasan_sehir": 5
+    },
+    "B11": {
+      "auc_ortalama": 0.7653,
+      "auc_en_dusuk": 0.6451,
+      "auc_en_yuksek": 0.8868,
+      "ortalama_yon": -0.017,
+      "parlaklasan_sehir": 5
+    },
+    "B12": {
+      "auc_ortalama": 0.7537,
+      "auc_en_dusuk": 0.6018,
+      "auc_en_yuksek": 0.8927,
+      "ortalama_yon": -0.038,
+      "parlaklasan_sehir": 4
+    }
+  },
+  "gruplar": {
+    "RGB": 0.8141,
+    "10 m bantlar": 0.8138,
+    "10 ve 20 m bantlar": 0.8386,
+    "13 bant": 0.8359
+  },
+  "sehir_grup_auc": {
+    "abudhabi": {
+      "RGB": 0.7162,
+      "10 m bantlar": 0.7309,
+      "10 ve 20 m bantlar": 0.7947,
+      "13 bant": 0.7989
+    },
+    "beihai": {
+      "RGB": 0.8686,
+      "10 m bantlar": 0.855,
+      "10 ve 20 m bantlar": 0.8688,
+      "13 bant": 0.8759
+    },
+    "beirut": {
+      "RGB": 0.8714,
+      "10 m bantlar": 0.8784,
+      "10 ve 20 m bantlar": 0.9113,
+      "13 bant": 0.9121
+    },
+    "bercy": {
+      "RGB": 0.7894,
+      "10 m bantlar": 0.7757,
+      "10 ve 20 m bantlar": 0.8041,
+      "13 bant": 0.785
+    },
+    "bordeaux": {
+      "RGB": 0.7871,
+      "10 m bantlar": 0.7899,
+      "10 ve 20 m bantlar": 0.838,
+      "13 bant": 0.8381
+    },
+    "cupertino": {
+      "RGB": 0.9017,
+      "10 m bantlar": 0.9066,
+      "10 ve 20 m bantlar": 0.9575,
+      "13 bant": 0.9499
+    },
+    "mumbai": {
+      "RGB": 0.7843,
+      "10 m bantlar": 0.8351,
+      "10 ve 20 m bantlar": 0.8522,
+      "13 bant": 0.8434
+    },
+    "paris": {
+      "RGB": 0.9426,
+      "10 m bantlar": 0.9459,
+      "10 ve 20 m bantlar": 0.952,
+      "13 bant": 0.9403
+    },
+    "pisa": {
+      "RGB": 0.7574,
+      "10 m bantlar": 0.7185,
+      "10 ve 20 m bantlar": 0.7065,
+      "13 bant": 0.7056
+    },
+    "saclay_e": {
+      "RGB": 0.7226,
+      "10 m bantlar": 0.7017,
+      "10 ve 20 m bantlar": 0.7007,
+      "13 bant": 0.7098
+    }
+  }
+}
