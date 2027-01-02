@@ -1,0 +1,45 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "parca_boyutu": 96,
+  "egitim": {
+    "96": {
+      "parca": 683,
+      "degisim_iceren_parca_orani": 0.6545,
+      "degisen_piksel_orani": 0.02372,
+      "piksel_basina_ortalama_gorulme": 1.17
+    },
+    "48": {
+      "parca": 2211,
+      "degisim_iceren_parca_orani": 0.6472,
+      "degisen_piksel_orani": 0.02366,
+      "piksel_basina_ortalama_gorulme": 3.77
+    },
+    "24": {
+      "parca": 7968,
+      "degisim_iceren_parca_orani": 0.6539,
+      "degisen_piksel_orani": 0.02422,
+      "piksel_basina_ortalama_gorulme": 13.6
+    }
+  },
+  "dogrulama": {
+    "96": {
+      "parca": 144,
+      "degisim_iceren_parca_orani": 0.7847,
+      "degisen_piksel_orani": 0.02223,
+      "piksel_basina_ortalama_gorulme": 1.19
+    }
+  },
+  "kenara_yaslanmazsa_kayip": {
+    "egitim": {
+      "piksel": 0.0887,
+      "degisen_piksel": 0.0926
+    },
+    "dogrulama": {
+      "piksel": 0.1751,
+      "degisen_piksel": 0.109
+    }
+  }
+}

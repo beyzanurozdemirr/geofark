@@ -8,6 +8,7 @@ import pytest
 from geofark.hizalama import VARSAYILAN_YONTEM
 from geofark.normalizasyon import KIRPMA
 from geofark.oscd import EGITIM_SEHIRLERI, HF_SURUMU, SEHIRLER
+from geofark.parcalama import PARCA_BOYUTU
 
 SONUCLAR = Path(__file__).parents[1] / "results"
 
@@ -30,8 +31,8 @@ def test_oscd_raporunda_test_etiketi_dagilimi_yok():
     assert all(s["degisen_piksel"] is None for s in test)
 
 
-@pytest.mark.parametrize("ad", ["hizalama.json", "normalizasyon.json"])
-def test_deney_sonucu_koddaki_veri_surumune_ait(ad):
+@pytest.mark.parametrize("ad", sorted(p.name for p in SONUCLAR.glob("*.json")))
+def test_her_sonuc_koddaki_veri_surumune_ait(ad):
     assert _oku(ad)["veri"]["surum"] == HF_SURUMU
 
 
@@ -56,3 +57,7 @@ def test_normalizasyon_sonucu_koddaki_ayarla_uretilmis():
     assert sonuc["kirpma"] == KIRPMA
     auc = {ad: y["auc_ortalama"] for ad, y in sonuc["yontemler"].items()}
     assert auc["goruntu_z"] > auc["genel_z"] > auc["yansitma"]
+
+
+def test_parcalama_sonucu_koddaki_boyutla_uretilmis():
+    assert _oku("parcalama.json")["parca_boyutu"] == PARCA_BOYUTU
