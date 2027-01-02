@@ -43,3 +43,8 @@ def test_her_piksel_kapsanir_ve_tekil_maskede_bir_kez_sayilir(sekil, adim):
         sayim[p.dilim] += maske
     assert (sayim == 1).all()
     assert len(set(parcalar)) == len(parcalar)
+
+
+def test_adim_verilmezse_parca_boyutu_kullanilir():
+    assert pencereler((16, 24), 8) == pencereler((16, 24), 8, 8)
+    assert len(pencereler((16, 24), 8)) == 6

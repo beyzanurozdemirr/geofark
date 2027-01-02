@@ -34,9 +34,13 @@ def eksen_konumlari(uzunluk: int, boyut: int, adim: int) -> tuple[int, ...]:
 
 
 def pencereler(
-    sekil: tuple[int, int], boyut: int = PARCA_BOYUTU, adim: int = PARCA_BOYUTU
+    sekil: tuple[int, int], boyut: int = PARCA_BOYUTU, adim: int | None = None
 ) -> tuple[Pencere, ...]:
-    """Görüntünün her pikselini en az bir kez kapsayan parçalar, satır satır."""
+    """Görüntünün her pikselini en az bir kez kapsayan parçalar, satır satır.
+
+    Adım verilmezse parça boyutuna eşittir; yalnızca kenara yaslananlar örtüşür.
+    """
+    adim = boyut if adim is None else adim
     return tuple(
         Pencere(y, x, boyut)
         for y in eksen_konumlari(sekil[0], boyut, adim)
