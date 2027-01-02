@@ -1,0 +1,179 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "kosullar": {
+    "sehir_sayisi": 4,
+    "piksel_payi": [
+      0.17,
+      0.23
+    ],
+    "birlikte_kalacaklar": [
+      [
+        "paris",
+        "bercy"
+      ]
+    ]
+  },
+  "aday_sayisi": 87,
+  "secilen": {
+    "sehirler": [
+      "aguasclaras",
+      "hongkong",
+      "nantes",
+      "rennes"
+    ],
+    "piksel_payi": 0.1714,
+    "degisim_orani": 0.02311,
+    "egitim_degisim_orani": 0.02285,
+    "dengesizlik": {
+      "degisim_orani": 0.0114,
+      "auc_ortalama": 0.1976,
+      "auc_yayilim": 0.0238
+    },
+    "toplam": 0.2328
+  },
+  "sonraki_adaylar": [
+    {
+      "sehirler": [
+        "hongkong",
+        "mumbai",
+        "rennes",
+        "saclay_e"
+      ],
+      "piksel_payi": 0.2276,
+      "degisim_orani": 0.02352,
+      "egitim_degisim_orani": 0.0227,
+      "dengesizlik": {
+        "degisim_orani": 0.0354,
+        "auc_ortalama": 0.1987,
+        "auc_yayilim": 0.0407
+      },
+      "toplam": 0.2748
+    },
+    {
+      "sehirler": [
+        "hongkong",
+        "nantes",
+        "pisa",
+        "rennes"
+      ],
+      "piksel_payi": 0.219,
+      "degisim_orani": 0.02164,
+      "egitim_degisim_orani": 0.02324,
+      "dengesizlik": {
+        "degisim_orani": 0.0711,
+        "auc_ortalama": 0.0457,
+        "auc_yayilim": 0.1885
+      },
+      "toplam": 0.3053
+    },
+    {
+      "sehirler": [
+        "abudhabi",
+        "bercy",
+        "bordeaux",
+        "paris"
+      ],
+      "piksel_payi": 0.179,
+      "degisim_orani": 0.02355,
+      "egitim_degisim_orani": 0.02275,
+      "dengesizlik": {
+        "degisim_orani": 0.0345,
+        "auc_ortalama": 0.0139,
+        "auc_yayilim": 0.2879
+      },
+      "toplam": 0.3364
+    },
+    {
+      "sehirler": [
+        "aguasclaras",
+        "bordeaux",
+        "mumbai",
+        "rennes"
+      ],
+      "piksel_payi": 0.1771,
+      "degisim_orani": 0.02045,
+      "egitim_degisim_orani": 0.02341,
+      "dengesizlik": {
+        "degisim_orani": 0.1352,
+        "auc_ortalama": 0.0402,
+        "auc_yayilim": 0.1662
+      },
+      "toplam": 0.3415
+    }
+  ],
+  "sehirler": {
+    "abudhabi": {
+      "piksel": 627215,
+      "degisen": 23592,
+      "auc": 0.7989
+    },
+    "aguasclaras": {
+      "piksel": 247275,
+      "degisen": 4056,
+      "auc": 0.749
+    },
+    "beihai": {
+      "piksel": 696344,
+      "degisen": 17318,
+      "auc": 0.8759
+    },
+    "beirut": {
+      "piksel": 1262600,
+      "degisen": 33918,
+      "auc": 0.9121
+    },
+    "bercy": {
+      "piksel": 142200,
+      "degisen": 1046,
+      "auc": 0.785
+    },
+    "bordeaux": {
+      "piksel": 238337,
+      "degisen": 2380,
+      "auc": 0.8381
+    },
+    "cupertino": {
+      "piksel": 799820,
+      "degisen": 18942,
+      "auc": 0.9499
+    },
+    "hongkong": {
+      "piksel": 375300,
+      "degisen": 13379,
+      "auc": 0.809
+    },
+    "mumbai": {
+      "piksel": 477906,
+      "degisen": 12244,
+      "auc": 0.8434
+    },
+    "nantes": {
+      "piksel": 303804,
+      "degisen": 3449,
+      "auc": 0.9175
+    },
+    "paris": {
+      "piksel": 159120,
+      "degisen": 458,
+      "auc": 0.9403
+    },
+    "pisa": {
+      "piksel": 557168,
+      "degisen": 9130,
+      "auc": 0.7056
+    },
+    "rennes": {
+      "piksel": 190857,
+      "degisen": 4932,
+      "auc": 0.9472
+    },
+    "saclay_e": {
+      "piksel": 439632,
+      "degisen": 4346,
+      "auc": 0.7098
+    }
+  }
+}
