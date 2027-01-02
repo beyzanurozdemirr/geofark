@@ -6,7 +6,7 @@ Aynı yerin iki tarihli Sentinel-2 uydu görüntüsünden değişim tespiti.
 - **Su alanı:** Tuz Gölü için NDWI indeksi
 - **Demo:** Streamlit ile değişim haritası
 
-> **Durum:** geliştirme aşamasında. Şu an veri indirme, ön işleme, parçalama ve veri keşfi hazır; henüz eğitilmiş model veya skor yok. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
+> **Durum:** geliştirme aşamasında. Veri hattı hazır ([1. hafta özeti](docs/HAFTA_1.md)); henüz eğitilmiş model yok. Öğrenmeyen [temel çizgi](docs/TEMEL_CIZGI.md) doğrulamada F1 0,282 alıyor, modeller bunu aşmaya çalışacak. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
 
 ## Neden iki ayrı yöntem?
 
@@ -47,6 +47,8 @@ ruff check .
 ruff format --check .
 pytest
 ```
+
+`dev` seçeneği PyTorch ve matplotlib de kurar. Linux'ta ekran kartı yoksa önce `pip install torch --index-url https://download.pytorch.org/whl/cpu` çalıştırmak indirmeyi çok küçültür.
 
 Testler küçük sentetik veriyle çalışır, OSCD indirmesi istemez.
 

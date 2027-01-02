@@ -1,7 +1,38 @@
 # İlerleme günlüğü
 
-**Tamamlanan son gün:** 5 / 28
-**Sıradaki:** 6. gün, ölçütler ve fark + Otsu temel çizgisi
+**Tamamlanan son gün:** 7 / 28
+**Sıradaki:** 8. gün, erken birleştirmeli U-Net
+
+## 7. gün: PyTorch veri kümesi, veri artırma, hafta özeti (2 Ocak 2027)
+
+Yapılanlar:
+
+- `geofark.artirma`: 8 konum ve tarih değişimi; görüntü, etiket ve maske birlikte değişir
+- `geofark.veri_kumesi`: eğitimde örtüşen ve artırılmış, doğrulamada her pikseli bir kez sayan parçalar
+- `geofark.deneyler.veri_yukleme`: hız, bellek ve parti içeriği ölçümü
+- GitHub testleri PyTorch'un işlemci sürümünü kuruyor
+- [1. hafta özeti](HAFTA_1.md)
+
+Sonuçlar: 16'lık parti 19 ms'de hazırlanıyor, eğitim verisi bellekte 572 MB tutuyor. 138 rastgele partinin hepsinde değişim var. Yerelde Python 3.13 ile 238 test geçti, ruff temiz. Henüz eğitilmiş model yok.
+
+Sonraki günlere notlar:
+
+- 8. gün: model girdisi iki tarihin kanal ekseninde birleşimi (26 kanal); çıktı parça boyutunda tek kanal.
+- 9. gün: kayıp yalnızca `maske` içinde hesaplanmalı. `DataLoader` işçisiz (`num_workers=0`) kullanılmalı.
+- 10. gün: aşılacak doğrulama F1'i 0,282. Artırmalı ve artırmasız eğitim karşılaştırılabilir.
+
+## 6. gün: ölçütler ve temel çizgi (2 Ocak 2027)
+
+Yapılanlar:
+
+- `geofark.olcutler`: toplanabilir piksel sayımı; kesinlik, duyarlılık, F1, IoU
+- `geofark.esikleme`: Otsu ve eğitimde F1'i en yüksek yapan eşik
+- `geofark.temel_cizgi`: 13 bantlı farkın büyüklüğü ve tek eşik
+- [Ölçütler ve temel çizgi belgesi](TEMEL_CIZGI.md), iki şehrin hata haritası
+
+Sonuçlar (4 doğrulama şehri): yumuşatma + sabit eşik F1 0,282, IoU 0,164; yalnız Otsu F1 0,172. Ayarlar yalnızca eğitim şehirlerinde seçildi.
+
+Not: `saclay_e` şehrinde F1 0,06; yanlış alarmların çoğu mevsimle değişen tarlalarda.
 
 ## 5. gün: veri keşfi (2 Ocak 2027)
 
