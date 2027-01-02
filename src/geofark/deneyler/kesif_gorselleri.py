@@ -31,12 +31,12 @@ def _sade_eksen(ax: Axes) -> None:
     ax.set_axisbelow(True)
 
 
-def _baslik(fig: Figure, baslik: str, aciklama: str) -> None:
+def baslik_ekle(fig: Figure, baslik: str, aciklama: str) -> None:
     fig.suptitle(baslik, x=0.02, ha="left", fontsize=12, fontweight="bold", color=MUREKKEP)
     fig.supxlabel(aciklama, x=0.02, ha="left", fontsize=8.5, color=SOLUK)
 
 
-def _tr(sayi: float, basamak: int) -> str:
+def ondalik_yaz(sayi: float, basamak: int) -> str:
     return f"{sayi:.{basamak}f}".replace(".", ",")
 
 
@@ -48,11 +48,11 @@ def sinif_dengesi_grafigi(sonuc: dict) -> Figure:
     ax = fig.subplots()
     ax.barh([ad for ad, _ in sirali], yuzde, height=0.55, color=MAVI)
     for i, deger in enumerate(yuzde):
-        ax.text(deger + 0.05, i, _tr(deger, 2), va="center", fontsize=9, color=MUREKKEP)
+        ax.text(deger + 0.05, i, ondalik_yaz(deger, 2), va="center", fontsize=9, color=MUREKKEP)
     _sade_eksen(ax)
     ax.grid(visible=False)
     ax.set_xticks([])
-    _baslik(
+    baslik_ekle(
         fig,
         "Değişen piksel her şehirde azınlıkta (%)",
         "10 eğitim şehri. Kaynak: results/sinif_dengesi.json",
@@ -84,8 +84,8 @@ def bant_grafigi(sonuc: dict) -> Figure:
     ax.set_xlim(0.44, 1.0)
     ax.set_ylim(-0.6, len(bantlar))
     isaretler = (0.5, 0.6, 0.7, 0.8, 0.9, 1.0)
-    ax.set_xticks(isaretler, [_tr(i, 1) for i in isaretler])
-    _baslik(
+    ax.set_xticks(isaretler, [ondalik_yaz(i, 1) for i in isaretler])
+    baslik_ekle(
         fig,
         "Tek bandın değişimi ayırma gücü (AUC)",
         "Nokta 10 eğitim şehrinin ortalaması, çizgi en düşük ve en yüksek şehir. "
@@ -123,7 +123,7 @@ def ornek_parcalar(
             ax.spines[:].set_visible(False)
         satir[2].contour(v.degisim[p.dilim], levels=[0.5], colors=ETIKET_RENGI, linewidths=1.6)
         satir[0].set_ylabel(v.sehir, fontsize=10, color=MUREKKEP)
-    _baslik(
+    baslik_ekle(
         fig,
         "Modelin göreceği parçalardan örnekler",
         f"Her kare {boyut} x {boyut} piksel. Şehirlerin en çok değişim içeren parçaları.\n"

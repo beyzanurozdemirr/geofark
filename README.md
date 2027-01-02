@@ -65,6 +65,6 @@ Testler küçük sentetik veriyle çalışır, OSCD indirmesi istemez.
 
 Projede [OSCD](https://huggingface.co/datasets/hkristen/oscd) (Onera Satellite Change Detection) verisi kullanılıyor. Veri **CC BY-NC-SA 4.0** lisanslıdır: atıf gerekir, ticari kullanım yasaktır, uyarlamalar aynı lisansla paylaşılır. Veri bu depoda yer almaz. İçeriği ve bilinen sorunları: [docs/VERI_KARTI.md](docs/VERI_KARTI.md).
 
-Depodaki kod [MIT](LICENSE) lisanslıdır. MIT lisansı OSCD verisini ve ondan uyarlanan [örnek görseli](docs/gorseller/README.md) kapsamaz.
+Depodaki kod [MIT](LICENSE) lisanslıdır. MIT lisansı OSCD verisini ve ondan uyarlanan [görselleri](docs/gorseller/README.md) kapsamaz.
 
 > R. C. Daudt, B. Le Saux, A. Boulch, Y. Gousseau. "Urban Change Detection for Multispectral Earth Observation Using Convolutional Neural Networks." IGARSS 2018, s. 2115-2118.
