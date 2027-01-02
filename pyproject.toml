@@ -18,7 +18,8 @@ geofark = "geofark.cli:main"
 
 [project.optional-dependencies]
 gorsel = ["matplotlib>=3.8"]
-dev = ["geofark[gorsel]", "pytest>=8", "ruff>=0.6"]
+egitim = ["torch>=2.4"]
+dev = ["geofark[gorsel,egitim]", "pytest>=8", "ruff>=0.6"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
