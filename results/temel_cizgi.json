@@ -1,0 +1,485 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "ayar_secimi": {
+    "kume": "egitim",
+    "tarama": [
+      {
+        "yumusatma": 0.0,
+        "esik": 1.6757,
+        "egitim_f1": 0.2378
+      },
+      {
+        "yumusatma": 0.5,
+        "esik": 1.5957,
+        "egitim_f1": 0.2401
+      },
+      {
+        "yumusatma": 1.0,
+        "esik": 1.5233,
+        "egitim_f1": 0.2424
+      },
+      {
+        "yumusatma": 1.5,
+        "esik": 1.488,
+        "egitim_f1": 0.2407
+      },
+      {
+        "yumusatma": 2.0,
+        "esik": 1.4545,
+        "egitim_f1": 0.2371
+      },
+      {
+        "yumusatma": 3.0,
+        "esik": 1.3514,
+        "egitim_f1": 0.2271
+      },
+      {
+        "yumusatma": 4.0,
+        "esik": 1.267,
+        "egitim_f1": 0.2151
+      }
+    ],
+    "secilen": {
+      "yumusatma": 1.0,
+      "esik": 1.5233,
+      "egitim_f1": 0.2424
+    }
+  },
+  "yontemler": {
+    "hepsi_degisti": {
+      "egitim": {
+        "toplam": {
+          "f1": 0.0447,
+          "iou": 0.0228,
+          "kesinlik": 0.0228,
+          "duyarlilik": 1.0
+        },
+        "sehir_f1_ortalama": 0.0362,
+        "sehirler": {
+          "abudhabi": {
+            "f1": 0.0725,
+            "iou": 0.0376,
+            "kesinlik": 0.0376,
+            "duyarlilik": 1.0
+          },
+          "beihai": {
+            "f1": 0.0485,
+            "iou": 0.0249,
+            "kesinlik": 0.0249,
+            "duyarlilik": 1.0
+          },
+          "beirut": {
+            "f1": 0.0523,
+            "iou": 0.0269,
+            "kesinlik": 0.0269,
+            "duyarlilik": 1.0
+          },
+          "bercy": {
+            "f1": 0.0146,
+            "iou": 0.0074,
+            "kesinlik": 0.0074,
+            "duyarlilik": 1.0
+          },
+          "bordeaux": {
+            "f1": 0.0198,
+            "iou": 0.01,
+            "kesinlik": 0.01,
+            "duyarlilik": 1.0
+          },
+          "cupertino": {
+            "f1": 0.0463,
+            "iou": 0.0237,
+            "kesinlik": 0.0237,
+            "duyarlilik": 1.0
+          },
+          "mumbai": {
+            "f1": 0.05,
+            "iou": 0.0256,
+            "kesinlik": 0.0256,
+            "duyarlilik": 1.0
+          },
+          "paris": {
+            "f1": 0.0057,
+            "iou": 0.0029,
+            "kesinlik": 0.0029,
+            "duyarlilik": 1.0
+          },
+          "pisa": {
+            "f1": 0.0322,
+            "iou": 0.0164,
+            "kesinlik": 0.0164,
+            "duyarlilik": 1.0
+          },
+          "saclay_e": {
+            "f1": 0.0196,
+            "iou": 0.0099,
+            "kesinlik": 0.0099,
+            "duyarlilik": 1.0
+          }
+        }
+      },
+      "dogrulama": {
+        "toplam": {
+          "f1": 0.0452,
+          "iou": 0.0231,
+          "kesinlik": 0.0231,
+          "duyarlilik": 1.0
+        },
+        "sehir_f1_ortalama": 0.0435,
+        "sehirler": {
+          "aguasclaras": {
+            "f1": 0.0323,
+            "iou": 0.0164,
+            "kesinlik": 0.0164,
+            "duyarlilik": 1.0
+          },
+          "hongkong": {
+            "f1": 0.0688,
+            "iou": 0.0356,
+            "kesinlik": 0.0356,
+            "duyarlilik": 1.0
+          },
+          "nantes": {
+            "f1": 0.0225,
+            "iou": 0.0114,
+            "kesinlik": 0.0114,
+            "duyarlilik": 1.0
+          },
+          "rennes": {
+            "f1": 0.0504,
+            "iou": 0.0258,
+            "kesinlik": 0.0258,
+            "duyarlilik": 1.0
+          }
+        }
+      }
+    },
+    "otsu": {
+      "egitim": {
+        "toplam": {
+          "f1": 0.1733,
+          "iou": 0.0948,
+          "kesinlik": 0.1009,
+          "duyarlilik": 0.6123
+        },
+        "sehir_f1_ortalama": 0.1832,
+        "sehirler": {
+          "abudhabi": {
+            "f1": 0.1905,
+            "iou": 0.1053,
+            "kesinlik": 0.1118,
+            "duyarlilik": 0.6441
+          },
+          "beihai": {
+            "f1": 0.1802,
+            "iou": 0.099,
+            "kesinlik": 0.1025,
+            "duyarlilik": 0.7462
+          },
+          "beirut": {
+            "f1": 0.5135,
+            "iou": 0.3455,
+            "kesinlik": 0.6011,
+            "duyarlilik": 0.4482
+          },
+          "bercy": {
+            "f1": 0.0428,
+            "iou": 0.0219,
+            "kesinlik": 0.0222,
+            "duyarlilik": 0.6472
+          },
+          "bordeaux": {
+            "f1": 0.0795,
+            "iou": 0.0414,
+            "kesinlik": 0.0431,
+            "duyarlilik": 0.5139
+          },
+          "cupertino": {
+            "f1": 0.4633,
+            "iou": 0.3015,
+            "kesinlik": 0.338,
+            "duyarlilik": 0.7359
+          },
+          "mumbai": {
+            "f1": 0.1688,
+            "iou": 0.0922,
+            "kesinlik": 0.0959,
+            "duyarlilik": 0.7036
+          },
+          "paris": {
+            "f1": 0.088,
+            "iou": 0.046,
+            "kesinlik": 0.0497,
+            "duyarlilik": 0.3843
+          },
+          "pisa": {
+            "f1": 0.0657,
+            "iou": 0.034,
+            "kesinlik": 0.0349,
+            "duyarlilik": 0.5624
+          },
+          "saclay_e": {
+            "f1": 0.0392,
+            "iou": 0.02,
+            "kesinlik": 0.0203,
+            "duyarlilik": 0.5642
+          }
+        }
+      },
+      "dogrulama": {
+        "toplam": {
+          "f1": 0.1724,
+          "iou": 0.0943,
+          "kesinlik": 0.0992,
+          "duyarlilik": 0.6574
+        },
+        "sehir_f1_ortalama": 0.1864,
+        "sehirler": {
+          "aguasclaras": {
+            "f1": 0.1215,
+            "iou": 0.0647,
+            "kesinlik": 0.071,
+            "duyarlilik": 0.4214
+          },
+          "hongkong": {
+            "f1": 0.2456,
+            "iou": 0.14,
+            "kesinlik": 0.1548,
+            "duyarlilik": 0.595
+          },
+          "nantes": {
+            "f1": 0.0807,
+            "iou": 0.042,
+            "kesinlik": 0.0423,
+            "duyarlilik": 0.8808
+          },
+          "rennes": {
+            "f1": 0.2979,
+            "iou": 0.175,
+            "kesinlik": 0.18,
+            "duyarlilik": 0.8646
+          }
+        }
+      }
+    },
+    "sabit_esik": {
+      "egitim": {
+        "toplam": {
+          "f1": 0.2378,
+          "iou": 0.1349,
+          "kesinlik": 0.2225,
+          "duyarlilik": 0.2553
+        },
+        "sehir_f1_ortalama": 0.2155,
+        "sehirler": {
+          "abudhabi": {
+            "f1": 0.2138,
+            "iou": 0.1197,
+            "kesinlik": 0.3976,
+            "duyarlilik": 0.1462
+          },
+          "beihai": {
+            "f1": 0.3676,
+            "iou": 0.2252,
+            "kesinlik": 0.4254,
+            "duyarlilik": 0.3237
+          },
+          "beirut": {
+            "f1": 0.4032,
+            "iou": 0.2525,
+            "kesinlik": 0.8839,
+            "duyarlilik": 0.2612
+          },
+          "bercy": {
+            "f1": 0.1573,
+            "iou": 0.0853,
+            "kesinlik": 0.0998,
+            "duyarlilik": 0.3709
+          },
+          "bordeaux": {
+            "f1": 0.0697,
+            "iou": 0.0361,
+            "kesinlik": 0.0409,
+            "duyarlilik": 0.2378
+          },
+          "cupertino": {
+            "f1": 0.4326,
+            "iou": 0.276,
+            "kesinlik": 0.5711,
+            "duyarlilik": 0.3481
+          },
+          "mumbai": {
+            "f1": 0.2215,
+            "iou": 0.1246,
+            "kesinlik": 0.3398,
+            "duyarlilik": 0.1643
+          },
+          "paris": {
+            "f1": 0.093,
+            "iou": 0.0487,
+            "kesinlik": 0.0514,
+            "duyarlilik": 0.4891
+          },
+          "pisa": {
+            "f1": 0.1367,
+            "iou": 0.0733,
+            "kesinlik": 0.0937,
+            "duyarlilik": 0.2524
+          },
+          "saclay_e": {
+            "f1": 0.06,
+            "iou": 0.0309,
+            "kesinlik": 0.0329,
+            "duyarlilik": 0.3447
+          }
+        }
+      },
+      "dogrulama": {
+        "toplam": {
+          "f1": 0.2577,
+          "iou": 0.1479,
+          "kesinlik": 0.3793,
+          "duyarlilik": 0.1952
+        },
+        "sehir_f1_ortalama": 0.2795,
+        "sehirler": {
+          "aguasclaras": {
+            "f1": 0.1626,
+            "iou": 0.0885,
+            "kesinlik": 0.1699,
+            "duyarlilik": 0.1558
+          },
+          "hongkong": {
+            "f1": 0.2258,
+            "iou": 0.1273,
+            "kesinlik": 0.4011,
+            "duyarlilik": 0.1571
+          },
+          "nantes": {
+            "f1": 0.3911,
+            "iou": 0.2431,
+            "kesinlik": 0.4788,
+            "duyarlilik": 0.3305
+          },
+          "rennes": {
+            "f1": 0.3387,
+            "iou": 0.2039,
+            "kesinlik": 0.5994,
+            "duyarlilik": 0.236
+          }
+        }
+      }
+    },
+    "yumusatma_sabit_esik": {
+      "egitim": {
+        "toplam": {
+          "f1": 0.2424,
+          "iou": 0.1379,
+          "kesinlik": 0.2117,
+          "duyarlilik": 0.2836
+        },
+        "sehir_f1_ortalama": 0.2283,
+        "sehirler": {
+          "abudhabi": {
+            "f1": 0.2451,
+            "iou": 0.1397,
+            "kesinlik": 0.4681,
+            "duyarlilik": 0.166
+          },
+          "beihai": {
+            "f1": 0.392,
+            "iou": 0.2438,
+            "kesinlik": 0.4246,
+            "duyarlilik": 0.3641
+          },
+          "beirut": {
+            "f1": 0.4159,
+            "iou": 0.2625,
+            "kesinlik": 0.9221,
+            "duyarlilik": 0.2685
+          },
+          "bercy": {
+            "f1": 0.1748,
+            "iou": 0.0958,
+            "kesinlik": 0.1114,
+            "duyarlilik": 0.4054
+          },
+          "bordeaux": {
+            "f1": 0.066,
+            "iou": 0.0341,
+            "kesinlik": 0.0379,
+            "duyarlilik": 0.2571
+          },
+          "cupertino": {
+            "f1": 0.4892,
+            "iou": 0.3238,
+            "kesinlik": 0.597,
+            "duyarlilik": 0.4144
+          },
+          "mumbai": {
+            "f1": 0.2281,
+            "iou": 0.1287,
+            "kesinlik": 0.2898,
+            "duyarlilik": 0.188
+          },
+          "paris": {
+            "f1": 0.0873,
+            "iou": 0.0456,
+            "kesinlik": 0.0478,
+            "duyarlilik": 0.5
+          },
+          "pisa": {
+            "f1": 0.1288,
+            "iou": 0.0689,
+            "kesinlik": 0.0834,
+            "duyarlilik": 0.2832
+          },
+          "saclay_e": {
+            "f1": 0.0555,
+            "iou": 0.0285,
+            "kesinlik": 0.0299,
+            "duyarlilik": 0.381
+          }
+        }
+      },
+      "dogrulama": {
+        "toplam": {
+          "f1": 0.2823,
+          "iou": 0.1644,
+          "kesinlik": 0.4313,
+          "duyarlilik": 0.2099
+        },
+        "sehir_f1_ortalama": 0.3008,
+        "sehirler": {
+          "aguasclaras": {
+            "f1": 0.1839,
+            "iou": 0.1013,
+            "kesinlik": 0.1969,
+            "duyarlilik": 0.1726
+          },
+          "hongkong": {
+            "f1": 0.2601,
+            "iou": 0.1495,
+            "kesinlik": 0.4867,
+            "duyarlilik": 0.1774
+          },
+          "nantes": {
+            "f1": 0.4314,
+            "iou": 0.275,
+            "kesinlik": 0.5514,
+            "duyarlilik": 0.3543
+          },
+          "rennes": {
+            "f1": 0.3279,
+            "iou": 0.1961,
+            "kesinlik": 0.5868,
+            "duyarlilik": 0.2275
+          }
+        }
+      }
+    }
+  }
+}
