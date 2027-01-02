@@ -1,7 +1,40 @@
 # İlerleme günlüğü
 
-**Tamamlanan son gün:** 3 / 28
-**Sıradaki:** 4. gün, 96x96 parçalama ve şehir bazında eğitim/doğrulama ayrımı
+**Tamamlanan son gün:** 5 / 28
+**Sıradaki:** 6. gün, ölçütler ve fark + Otsu temel çizgisi
+
+## 5. gün: veri keşfi (2 Ocak 2027)
+
+Yapılanlar:
+
+- `geofark.deneyler.sinif_dengesi`: değişim oranı, değişim alanlarının sayısı ve boyutu
+- `geofark.deneyler.bant_ayirma`: 13 bandın ve dört bant grubunun ayırma gücü
+- `geofark.deneyler.kesif_gorselleri`: iki grafik ve üç şehirden örnek parçalar
+- [Parçalama ve veri keşfi belgesi](VERI_KESFI.md)
+
+Sonuçlar (yalnızca 10 eğitim şehri):
+
+- Değişen 1 piksele 42,8 değişmeyen düşüyor; 761 değişim alanının ortancası 55 piksel
+- En güçlü tek bant B05 (AUC 0,801), en zayıfı B10 (0,528). RGB 0,814, 13 bant 0,836
+- Yerelde Python 3.13 ile 185 test geçti, ruff temiz. Henüz model veya skor yok.
+
+Sonraki günlere notlar:
+
+- 6. gün: ölçüt `gecerli` ve `tekil_maskeler` ile hesaplanmalı; skor toplamda ve şehir bazında yazılmalı.
+- 9. ve 13. gün: 42,8'lik tam ağırlık çok yanlış alarm üretebilir; daha küçük ağırlıklar da denenmeli.
+- 15. gün: 60 m bantlar çıkarılmış 10 bantlı seçenek de karşılaştırılabilir.
+
+## 4. gün: parçalama ve doğrulama ayrımı (2 Ocak 2027)
+
+Yapılanlar:
+
+- `geofark.ayrim`: 10 eğitim, 4 doğrulama şehri (`aguasclaras`, `hongkong`, `nantes`, `rennes`); 87 aday arasından model skoruna bakmadan seçildi
+- `geofark.parcalama`: kenara yaslanan 96x96 pencereler, her pikseli bir kez saydıran maskeler
+- `geofark.parcalar`: bütün görüntünün istatistiğiyle normallenmiş parçalar
+
+Sonuç: 48 piksel adımla 2.211 eğitim, 96 adımla 144 doğrulama parçası. Kenara yaslama olmasa eğitimdeki değişen piksellerin %9,3'ü hiç görülmezdi.
+
+Not: doğrulama şehirleri eğitimdekilerden biraz daha kolay (fark AUC'si 0,856 ve 0,836).
 
 ## 3. gün: bant okuma, hizalama, normalizasyon (30 Aralık 2026)
 

@@ -6,7 +6,7 @@ Aynı yerin iki tarihli Sentinel-2 uydu görüntüsünden değişim tespiti.
 - **Su alanı:** Tuz Gölü için NDWI indeksi
 - **Demo:** Streamlit ile değişim haritası
 
-> **Durum:** geliştirme aşamasında. Şu an veri indirme, denetim, bant okuma ve normalizasyon hazır; henüz eğitilmiş model veya skor yok. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
+> **Durum:** geliştirme aşamasında. Şu an veri indirme, ön işleme, parçalama ve veri keşfi hazır; henüz eğitilmiş model veya skor yok. Güncel durum: [docs/ILERLEME.md](docs/ILERLEME.md), plan: [docs/PLAN.md](docs/PLAN.md).
 
 ## Neden iki ayrı yöntem?
 
@@ -36,6 +36,10 @@ geofark dogrula    # 24 şehrin bantlarını, etiketlerini ve tarihlerini denetl
 
 Bantların okunması, 10 m ızgaraya taşınması ve normalizasyonu Python'dan kullanılır. Örnek kod, kararlar ve ölçümler: [docs/ON_ISLEME.md](docs/ON_ISLEME.md).
 
+Eğitim/doğrulama ayrımı, parçalama ve verinin özellikleri: [docs/VERI_KESFI.md](docs/VERI_KESFI.md).
+
+![OSCD örnekleri: önce, sonra ve etiketlenen değişim](docs/gorseller/ornek_parcalar.png)
+
 ## Geliştirme
 
 ```bash
@@ -53,7 +57,7 @@ Testler küçük sentetik veriyle çalışır, OSCD indirmesi istemez.
 | `src/geofark/` | Python paketi |
 | `tests/` | Testler |
 | `src/geofark/deneyler/` | Yeniden çalıştırılabilir ölçümler |
-| `docs/` | Plan, veri kartı, ön işleme kararları ve ilerleme günlüğü |
+| `docs/` | Plan, veri kartı, ön işleme, veri keşfi ve ilerleme günlüğü |
 | `results/` | Denetim ve deney sonuçları (JSON) |
 | `models/` | Küçük model ağırlıkları |
 
@@ -61,6 +65,6 @@ Testler küçük sentetik veriyle çalışır, OSCD indirmesi istemez.
 
 Projede [OSCD](https://huggingface.co/datasets/hkristen/oscd) (Onera Satellite Change Detection) verisi kullanılıyor. Veri **CC BY-NC-SA 4.0** lisanslıdır: atıf gerekir, ticari kullanım yasaktır, uyarlamalar aynı lisansla paylaşılır. Veri bu depoda yer almaz. İçeriği ve bilinen sorunları: [docs/VERI_KARTI.md](docs/VERI_KARTI.md).
 
-Depodaki kod [MIT](LICENSE) lisanslıdır. MIT lisansı OSCD verisini kapsamaz.
+Depodaki kod [MIT](LICENSE) lisanslıdır. MIT lisansı OSCD verisini ve ondan uyarlanan [örnek görseli](docs/gorseller/README.md) kapsamaz.
 
 > R. C. Daudt, B. Le Saux, A. Boulch, Y. Gousseau. "Urban Change Detection for Multispectral Earth Observation Using Convolutional Neural Networks." IGARSS 2018, s. 2115-2118.
