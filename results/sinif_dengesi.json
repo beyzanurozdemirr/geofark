@@ -1,0 +1,87 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "toplam": {
+    "piksel": 5400342,
+    "degisen_piksel": 123374,
+    "degisim_orani": 0.02285,
+    "degismeyen_bolu_degisen": 42.8,
+    "alan_sayisi": 761,
+    "alan_yuzdelikleri": {
+      "10": 17.0,
+      "25": 29.0,
+      "50": 55.0,
+      "75": 118.0,
+      "90": 286.0
+    },
+    "kucuk_alan_siniri": 10,
+    "kucuk_alan_orani": 0.0407,
+    "kucuk_alanlarin_piksel_payi": 0.0021,
+    "en_buyuk_yuzde_onun_piksel_payi": 0.6235,
+    "sinirdaki_degisen_piksel_orani": 0.337
+  },
+  "sehirler": {
+    "abudhabi": {
+      "degisim_orani": 0.03761,
+      "alan_sayisi": 86,
+      "ortanca_alan": 77.5,
+      "en_buyuk_alan": 5899
+    },
+    "beihai": {
+      "degisim_orani": 0.02487,
+      "alan_sayisi": 115,
+      "ortanca_alan": 71.0,
+      "en_buyuk_alan": 2347
+    },
+    "beirut": {
+      "degisim_orani": 0.02686,
+      "alan_sayisi": 225,
+      "ortanca_alan": 47.0,
+      "en_buyuk_alan": 4200
+    },
+    "bercy": {
+      "degisim_orani": 0.00736,
+      "alan_sayisi": 17,
+      "ortanca_alan": 21.0,
+      "en_buyuk_alan": 575
+    },
+    "bordeaux": {
+      "degisim_orani": 0.00999,
+      "alan_sayisi": 26,
+      "ortanca_alan": 55.5,
+      "en_buyuk_alan": 419
+    },
+    "cupertino": {
+      "degisim_orani": 0.02368,
+      "alan_sayisi": 106,
+      "ortanca_alan": 43.0,
+      "en_buyuk_alan": 5872
+    },
+    "mumbai": {
+      "degisim_orani": 0.02562,
+      "alan_sayisi": 88,
+      "ortanca_alan": 49.5,
+      "en_buyuk_alan": 2692
+    },
+    "paris": {
+      "degisim_orani": 0.00288,
+      "alan_sayisi": 16,
+      "ortanca_alan": 23.0,
+      "en_buyuk_alan": 118
+    },
+    "pisa": {
+      "degisim_orani": 0.01639,
+      "alan_sayisi": 51,
+      "ortanca_alan": 83.0,
+      "en_buyuk_alan": 1189
+    },
+    "saclay_e": {
+      "degisim_orani": 0.00989,
+      "alan_sayisi": 31,
+      "ortanca_alan": 72.0,
+      "en_buyuk_alan": 591
+    }
+  }
+}
