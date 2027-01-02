@@ -12,3 +12,4 @@ Gerçekten çalıştırılmış denetim ve deneylerin JSON çıktıları burada 
 | `sinif_dengesi.json` | Değişim oranı ve değişim alanlarının boyutu (10 eğitim şehri) | `python -m geofark.deneyler.sinif_dengesi --cikti results/sinif_dengesi.json` |
 | `bant_ayirma.json` | Bantların ve bant gruplarının ayırma gücü (AUC, 10 eğitim şehri) | `python -m geofark.deneyler.bant_ayirma --cikti results/bant_ayirma.json` |
 | `temel_cizgi.json` | Öğrenmeyen dört yöntemin eğitim ve doğrulama skorları, seçilen eşik | `python -m geofark.deneyler.temel_cizgi --cikti results/temel_cizgi.json` |
+| `veri_yukleme.json` | Parti hazırlama süresi, bellek, partilerdeki değişim oranı | `python -m geofark.deneyler.veri_yukleme --cikti results/veri_yukleme.json` |

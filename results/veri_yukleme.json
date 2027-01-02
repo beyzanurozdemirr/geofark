@@ -1,0 +1,27 @@
+{
+  "veri": {
+    "depo": "hkristen/oscd",
+    "surum": "4958d786c1389ede1511d91a6ecf1a75c4074933"
+  },
+  "parca_boyutu": 96,
+  "parti_boyutu": 16,
+  "tohum": 0,
+  "islemci_cekirdegi": 2,
+  "egitim_parcasi": 2211,
+  "dogrulama_parcasi": 144,
+  "bellek_mb": {
+    "egitim": 572,
+    "dogrulama": 118
+  },
+  "parti_hazirlama_ms": {
+    "0": 19.4,
+    "2": 25.2
+  },
+  "partide_degisen_piksel_orani": {
+    "parti_sayisi": 138,
+    "en_dusuk": 0.00703,
+    "ortanca": 0.02054,
+    "en_yuksek": 0.09191,
+    "degisimsiz_parti": 0
+  }
+}
